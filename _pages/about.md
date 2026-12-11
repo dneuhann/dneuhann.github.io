@@ -22,7 +22,7 @@ I am an associate professor of finance at the University of Texas at Austin, McC
 <small> with Harold L. Cole and Guillermo Ordonez </small>  
 <small> -- updated November 2026 </small>  
 
-3. ###  [Walrasian Sovereign Debt Auctions: Default Risk Meets Liquidity Shocks](https://dneuhann.github.io/files/cno_revelation.pdf)  
+3. ###  [Walrasian Sovereign Debt Auctions: Default Risk Meets Liquidity Shocks](https://dneuhann.github.io/files/cno_revelation.pdf) \[[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813783)\]  
 <small> with Harold L. Cole and Guillermo Ordonez </small>  
 <small> -- Preliminary working paper, December 2026  </small>  
 <small> -- This paper contain new methods for solving multidimensional Walrasian bond auctions </small>
