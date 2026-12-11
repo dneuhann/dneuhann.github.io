@@ -24,7 +24,7 @@ I am an associate professor of finance at the University of Texas at Austin, McC
 
 3. ###  [Walrasian Sovereign Debt Auctions: Default Risk Meets Liquidity Shocks](https://dneuhann.github.io/files/cno_revelation.pdf)  
 <small> with Harold L. Cole and Guillermo Ordonez </small>  
-<small> Preliminary working paper, December 2026 </small>
+<small> Preliminary working paper, December 2026 </small>  
 <small> This paper contain new methods for solving multidimensional Walrasian bond auctions </small>
 
 4. ###  [Rules versus Disclosure: Prudential Regulation and Market Discipline ](https://dneuhann.github.io/files/ffn_rules.pdf) \[[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4799706)\]  
