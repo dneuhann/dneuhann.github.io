@@ -20,7 +20,7 @@ I am an associate professor of finance at the University of Texas at Austin, McC
 
 2. ###  [How to Sell Public Debt in Uncertain Times](https://dneuhann.github.io/files/cno_howtosell.pdf) \[[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5191328)\]  
 <small> with Harold L. Cole and Guillermo Ordonez </small>  
-<small> (updated November 2026) </small>  
+<small> -- updated November 2026 </small>  
 
 3. ###  [Walrasian Sovereign Debt Auctions: Default Risk Meets Liquidity Shocks](https://dneuhann.github.io/files/cno_revelation.pdf)  
 <small> with Harold L. Cole and Guillermo Ordonez </small>  
@@ -33,7 +33,7 @@ I am an associate professor of finance at the University of Texas at Austin, McC
 
 5. ###  [Demand-system Asset Pricing: Theoretical Foundations](https://dneuhann.github.io/files/ffn_demand.pdf) \[[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4672473)\]  
 <small> with William Fuchs and Satoshi Fukuda </small>  
-<small> revise and resubmit, **Journal of Finance** (updated October 2026)  </small>  
+<small> -- revise and resubmit, **Journal of Finance** (updated October 2026)  </small>  
 <small> -- Koijen and Yogo wrote a response to our paper. See [here](https://dneuhann.github.io/files/ffn_reply_ky25.pdf) for our initial reactions. </small>  
 <small> -- This [note](https://dneuhann.github.io/files/ffn_estimators.pdf) adresses their claim that we use an incorrect estimator. </small>  
 
@@ -41,7 +41,7 @@ I am an associate professor of finance at the University of Texas at Austin, McC
 <small> with Michael Sockin </small>
 
 7. ###  [Inefficient Asset Price Booms](https://dneuhann.github.io/files/n_booms.pdf) \[[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3095730)\]    
-<small> revise and resubmit, **Review of Financial Studies** </small>  
+<small> -- revise and resubmit, **Review of Financial Studies** </small>  
 <small> -- Winner, Lamfalussy Fellowship </small>  
 <small> -- Runner-up, 2016 European Systemic Risk Board Ieke van den Burg Prize  </small>
 
